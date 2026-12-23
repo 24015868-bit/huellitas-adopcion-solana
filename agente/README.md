@@ -60,7 +60,7 @@ npm test                    # pruebas automáticas (RPC y modelo simulados)
 | `Mascota` | `["mascota", refugio, id u32 LE]` | campo `refugio` |
 | `Solicitud` | `["solicitud", mascota, adoptante]` | campo `mascota` |
 
-Program ID (Devnet): `ATvb4Msom2jT342BSdzFWzaepTPYxWdsrs1A1EacXUx`. El IDL se reutiliza de `../frontend/src/idl/adopcion.json`. Todos los campos numéricos son `u8/u16/u32`, por lo que no hay conversión `BigInt`.
+Program ID (Devnet): `ATvb4Msom2jT342BSdzFWzaepzTPYxWdsrs1A1EacXUx`. El IDL se reutiliza de `../frontend/src/idl/adopcion.json`. Todos los campos numéricos son `u8/u16/u32`, por lo que no hay conversión `BigInt`.
 
 ### Indicadores devueltos
 

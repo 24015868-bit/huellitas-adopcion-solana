@@ -6,8 +6,8 @@ Proyecto final del bootcamp Solana (nivel Advanced) · **Ruta elegida: proyecto 
 |---|---|
 | **Autora** | Mariana Dávila Méndez |
 | **Correo de registro** | 24015868@es.uveg.edu.mx|
-| **Program ID (Devnet)** | `ATvb4Msom2jT342BSdzFWzaepTPYxWdsrs1A1EacXUx` |
-| **Ver programa en el Explorer** | https://explorer.solana.com/address/ATvb4Msom2jT342BSdzFWzaepTPYxWdsrs1A1EacXUx?cluster=devnet |
+| **Program ID (Devnet)** | `ATvb4Msom2jT342BSdzFWzaepzTPYxWdsrs1A1EacXUx` |
+| **Ver programa en el Explorer** | https://explorer.solana.com/address/ATvb4Msom2jT342BSdzFWzaepzTPYxWdsrs1A1EacXUx?cluster=devnet |
 | **Repositorio** | https://github.com/24015868-bit/huellitas-adopcion-solana |
 | **Demo (60–90 s)** | https://youtu.be/38M176HEa3w |
 
